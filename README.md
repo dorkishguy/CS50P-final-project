@@ -85,15 +85,5 @@ pytest test_project.py
 
 Tests verify quest generation, player data structure, stats formatting, and data persistence.
 
-## Future Enhancements
-
-- Level-up system with milestones
-- Daily reward bonuses for consistent play
-- Quest filtering by category and difficulty
-- Leaderboard functionality
-- Customizable quest creation
-
 ---
-
-*Built to turn procrastination into progression.*
 # CS50P-final-project
