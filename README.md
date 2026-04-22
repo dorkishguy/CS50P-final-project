@@ -1,4 +1,5 @@
 # Quest - Gamified Habit Tracker
+#### Video Demo: https://youtu.be/NJzdg9Z3NZk
 
 A Python-based quest and gamification system that turns your daily goals into an RPG-style adventure. Complete quests across multiple categories to earn XP, maintain streaks, and level up your productivity.
 
